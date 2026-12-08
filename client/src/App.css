@@ -1,0 +1,100 @@
+.user-container{
+	display:grid;
+	grid-template-columns:repeat(3,1fr);
+	gap:20px;
+	padding:20px;
+	align-items:start;
+}
+.heading{
+	background: #d7d7d7;
+	width:100%;
+	height:50px;
+	display:flex;
+	justify-content:center;
+	align-items:center;
+}
+.user-card{
+	width:100%;
+	height:auto;
+	padding:20px;
+	border-radius:10px;
+	border:1px solid #414141;
+	background-color:white;
+	overflow:hidden;
+	box-sizing:border-box;
+}
+.user-header{
+	display:flex;
+	align-items:center;
+	gap:15px;
+	margin-bottom:20px;
+	min-width:0;
+}
+.user-header img{
+	width:65px;
+	height:65px;
+	border-radius:50%;
+	object-fit:cover;
+	flex-shrink:0;
+}
+.user-info{
+	margin:0 0 5px;
+	overflow:hidden; 
+}
+.user-info p{
+	margin:0;
+	color:gray;
+}
+.user-details{
+	border-bottom:1px solid #ddd;
+	padding-bottom:7px;
+}
+.user-details p,
+.user-section p{
+	margin:8px 0;
+	font-size:15px;
+	overflow:hidden;
+	text-overflow:ellipsis;
+}
+.user-section{
+	margin-top:15px;
+	margin-bottom:5px;
+}
+.user-section h4{
+	margin:0 0 8px;
+}
+@media(max-width:900px){
+	.user-container{
+		grid-template-columns:repeat(2,1fr);
+	}
+}
+@media(max-width:600px){
+	.user-container{
+		grid-template-columns:1fr;
+		padding:12px;
+	}
+}
+.profile-btn{
+	border:1px solid #b5b3b3;
+	border-radius:5px;
+	cursor:pointer;
+	width:50%;
+}
+.extra-details-btn{
+	border:1px solid #b5b3b3;
+	border-radius:5px;
+	cursor:pointer;
+	width:50%;
+}
+.extra-details-btn:hover
+.profile-btn:hover{
+	background: #e5dcdc;
+	border:1px solid #9f9a9a;
+}
+.btn-container{
+	width:100%;
+	margin-top:10px;
+	display:flex;
+	gap:20px;
+	justify-content:center;
+}
